@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Contact | Contact Management System</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #74ebd5, #9face6);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: #ffffff;
+            width: 420px;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #333;
+        }
+
+        label {
+            font-weight: bold;
+            color: #555;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #6c63ff;
+        }
+
+        textarea {
+            resize: none;
+            height: 70px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #6c63ff;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #574fd6;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Add New Contact</h2>
+
+    <form action="addContact" method="post">
+
+        <label>Full Name</label>
+        <input type="text" name="name" placeholder="Enter full name" required>
+
+        <label>Phone Number</label>
+        <input 
+            type="tel"
+            name="phone"
+            placeholder="Enter 10-digit number"
+            pattern="[0-9]{10}"
+            maxlength="10"
+            required
+        >
+
+        <label>Email</label>
+        <input type="email" name="email" placeholder="example@email.com">
+
+        <label>Address</label>
+        <textarea name="address" placeholder="Enter address"></textarea>
+
+        <label>Date of Birth</label>
+        <input type="date" name="dob">
+
+        <label>Notes</label>
+        <textarea name="notes" placeholder="Additional notes"></textarea>
+
+        <button type="submit">Save Contact</button>
+
+    </form>
+</div>
+
+</body>
+</html>

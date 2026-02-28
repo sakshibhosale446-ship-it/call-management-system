@@ -1,0 +1,97 @@
+<web-app>
+
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>LoginServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+     <servlet>
+        <servlet-name>RegisterServlet</servlet-name>
+        <servlet-class>RegisterServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>RegisterServlet</servlet-name>
+        <url-pattern>/register</url-pattern>
+    </servlet-mapping>
+
+<servlet>
+    <servlet-name>AddContactServlet</servlet-name>
+    <servlet-class>AddContactServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>AddContactServlet</servlet-name>
+    <url-pattern>/addContact</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>ViewContactServlet</servlet-name>
+    <servlet-class>ViewContactServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>ViewContactServlet</servlet-name>
+    <url-pattern>/viewContacts</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>SearchContactServlet</servlet-name>
+    <servlet-class>SearchContactServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>SearchContactServlet</servlet-name>
+    <url-pattern>/searchContact</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>DeleteContactServlet</servlet-name>
+    <servlet-class>DeleteContactServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>DeleteContactServlet</servlet-name>
+    <url-pattern>/deleteContact</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>LoadContactServlet</servlet-name>
+    <servlet-class>LoadContactServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>LoadContactServlet</servlet-name>
+    <url-pattern>/loadContact</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>UpdateContactServlet</servlet-name>
+    <servlet-class>UpdateContactServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>UpdateContactServlet</servlet-name>
+    <url-pattern>/updateContact</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>AdminDashboardServlet</servlet-name>
+    <servlet-class>AdminDashboardServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>AdminDashboardServlet</servlet-name>
+    <url-pattern>/adminDashboard</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>AdminViewUserContactsServlet</servlet-name>
+    <servlet-class>AdminViewUserContactsServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>AdminViewUserContactsServlet</servlet-name>
+    <url-pattern>/adminViewContacts</url-pattern>
+</servlet-mapping>
+
+
+</web-app>
